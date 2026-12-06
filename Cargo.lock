@@ -2417,9 +2417,9 @@ checksum = "6b1e7f9a428571be2dc5bc0505c13fb6bf936822b894ec87abf8a08a4e51742d"
 
 [[package]]
 name = "rustc_tools_util"
-version = "0.4.2"
+version = "0.4.3"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "a3b75158011a63889ba12084cf1224baad7bcad50f6ee7c842f772b74aa148ed"
+checksum = "1f1f38aafbdc898e4c4af04d961d2f03539e6b0ae36253ce871a3b2a7188f564"
 
 [[package]]
 name = "rustc_version"
